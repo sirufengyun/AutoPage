@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoPage</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📖 <span data-i18n="popupTitle">Auto Page</span></h1>
+
+    <div class="status-section">
+      <div class="status-row">
+        <span class="label" data-i18n="statusLabel">Status:</span>
+        <span id="status-badge" class="status-badge disabled" data-i18n="disabled">Disabled</span>
+      </div>
+      <div class="status-row">
+        <span class="label" data-i18n="loadedLabel">Loaded:</span>
+        <span><span id="loaded-count">0</span> <span data-i18n="unitPage">pages</span></span>
+      </div>
+      <div class="status-row">
+        <span class="label" data-i18n="nextPageLabel">Next:</span>
+        <span id="next-url" class="next-url">-</span>
+      </div>
+    </div>
+
+    <div class="control-section">
+      <button id="toggle-btn" class="toggle-btn enable" data-i18n="enableBtn">Enable Auto Page</button>
+    </div>
+
+    <div class="settings-section">
+      <h3 data-i18n="settingsTitle">⚙️ Settings</h3>
+      <div class="setting-row">
+        <label for="preload-input" data-i18n="preloadLabel">Preload pages:</label>
+        <input type="number" id="preload-input" min="1" max="10" value="3" />
+        <span data-i18n="unitPage">pages</span>
+      </div>
+      <div class="setting-row">
+        <label for="threshold-input" data-i18n="triggerLabel">Trigger distance:</label>
+        <input type="number" id="threshold-input" min="100" max="2000" value="800" />
+        <span data-i18n="unitPx">px</span>
+      </div>
+      <div class="setting-row">
+        <label for="fill-input" data-i18n="fillLabel">Fill viewport:</label>
+        <input type="number" id="fill-input" min="1" max="10" value="3" />
+        <span data-i18n="unitTimes">x</span>
+      </div>
+      <div class="setting-row">
+        <label for="max-input" data-i18n="maxLabel">Max pages:</label>
+        <input type="number" id="max-input" min="1" max="200" value="50" />
+        <span data-i18n="unitPage">pages</span>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button id="load-next-btn" class="action-btn" data-i18n="loadNextBtn">Load Next Batch</button>
+      <button id="reset-btn" class="action-btn secondary" data-i18n="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

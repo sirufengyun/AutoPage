@@ -1,0 +1,93 @@
+{
+  "extName": {
+    "message": "AutoPage"
+  },
+  "extDesc": {
+    "message": "Auto-detect next page links, fetch and merge subsequent content inline without page navigation."
+  },
+  "popupTitle": {
+    "message": "📖 Auto Page"
+  },
+  "statusLabel": {
+    "message": "Status:"
+  },
+  "loadedLabel": {
+    "message": "Loaded:"
+  },
+  "nextPageLabel": {
+    "message": "Next:"
+  },
+  "enableBtn": {
+    "message": "Enable Auto Page"
+  },
+  "disableBtn": {
+    "message": "Disable Auto Page"
+  },
+  "settingsTitle": {
+    "message": "⚙️ Settings"
+  },
+  "preloadLabel": {
+    "message": "Preload pages:"
+  },
+  "triggerLabel": {
+    "message": "Trigger distance:"
+  },
+  "fillLabel": {
+    "message": "Fill viewport:"
+  },
+  "maxLabel": {
+    "message": "Max pages:"
+  },
+  "loadNextBtn": {
+    "message": "Load Next Batch"
+  },
+  "resetBtn": {
+    "message": "Reset"
+  },
+  "unitPage": {
+    "message": "pages"
+  },
+  "unitPx": {
+    "message": "px"
+  },
+  "unitTimes": {
+    "message": "x"
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "disabled": {
+    "message": "Disabled"
+  },
+  "unavailable": {
+    "message": "Unavailable"
+  },
+  "onlyWeb": {
+    "message": "Web pages only"
+  },
+  "notInjected": {
+    "message": "Not injected"
+  },
+  "refreshPage": {
+    "message": "Refresh page to use"
+  },
+  "none": {
+    "message": "None"
+  },
+  "toastEnabled": {
+    "message": "Auto page enabled, preloading…"
+  },
+  "toastLastPage": {
+    "message": "Reached last page ($count$ sections total)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNoLink": {
+    "message": "No next page link found"
+  },
+  "statusEnabled": {
+    "message": "Enabled"
+  },
+  "statusDisabled": {
+    "message": "Disabled"
+  }
+}

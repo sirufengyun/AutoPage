@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#bg)"/>
+  <!-- 书本 -->
+  <path d="M30 35 L64 30 L64 95 L30 100 Z" fill="white" opacity="0.9"/>
+  <path d="M98 35 L64 30 L64 95 L98 100 Z" fill="white" opacity="0.7"/>
+  <!-- 书脊 -->
+  <line x1="64" y1="30" x2="64" y2="95" stroke="#667eea" stroke-width="2"/>
+  <!-- 文字行 -->
+  <line x1="38" y1="50" x2="58" y2="48" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+  <line x1="38" y1="60" x2="58" y2="58" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+  <line x1="38" y1="70" x2="55" y2="68" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="48" x2="90" y2="50" stroke="#764ba2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="58" x2="90" y2="60" stroke="#764ba2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="68" x2="87" y2="70" stroke="#764ba2" stroke-width="2" stroke-linecap="round"/>
+  <!-- 箭头 -->
+  <path d="M85 85 L95 95 L85 105" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="75" y1="95" x2="95" y2="95" stroke="white" stroke-width="4" stroke-linecap="round"/>
+</svg>

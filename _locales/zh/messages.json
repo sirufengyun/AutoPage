@@ -1,0 +1,93 @@
+{
+  "extName": {
+    "message": "AutoPage"
+  },
+  "extDesc": {
+    "message": "自动识别下一页链接，提前把后续内容抓取并合并到当前页面下方，无需跳转。"
+  },
+  "popupTitle": {
+    "message": "📖 自动翻页"
+  },
+  "statusLabel": {
+    "message": "状态:"
+  },
+  "loadedLabel": {
+    "message": "已加载:"
+  },
+  "nextPageLabel": {
+    "message": "下一页:"
+  },
+  "enableBtn": {
+    "message": "启用自动翻页"
+  },
+  "disableBtn": {
+    "message": "禁用自动翻页"
+  },
+  "settingsTitle": {
+    "message": "⚙️ 设置"
+  },
+  "preloadLabel": {
+    "message": "预加载页数:"
+  },
+  "triggerLabel": {
+    "message": "触发距离:"
+  },
+  "fillLabel": {
+    "message": "续填视口:"
+  },
+  "maxLabel": {
+    "message": "最多加载:"
+  },
+  "loadNextBtn": {
+    "message": "手动加载下一批"
+  },
+  "resetBtn": {
+    "message": "重置状态"
+  },
+  "unitPage": {
+    "message": "页"
+  },
+  "unitPx": {
+    "message": "px"
+  },
+  "unitTimes": {
+    "message": "倍"
+  },
+  "enabled": {
+    "message": "已启用"
+  },
+  "disabled": {
+    "message": "已禁用"
+  },
+  "unavailable": {
+    "message": "不可用"
+  },
+  "onlyWeb": {
+    "message": "仅限网页使用"
+  },
+  "notInjected": {
+    "message": "未注入"
+  },
+  "refreshPage": {
+    "message": "刷新页面后使用"
+  },
+  "none": {
+    "message": "无"
+  },
+  "toastEnabled": {
+    "message": "已开启自动翻页，正在预加载…"
+  },
+  "toastLastPage": {
+    "message": "已加载到最后一页（共 $count$ 段）",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNoLink": {
+    "message": "未找到下一页链接"
+  },
+  "statusEnabled": {
+    "message": "已启用"
+  },
+  "statusDisabled": {
+    "message": "已禁用"
+  }
+}
